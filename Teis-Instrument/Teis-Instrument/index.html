@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Tei's Instrument</title>
+  <!-- Google Fonts: Space Grotesk + Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Shared Project Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <i class="fa-solid fa-guitar"></i>
+        <span class="neon-text">Tei's Instrument</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html" class="">Shop</a></li>
+        <li><a href="cart.html" class="">Cart</a></li>
+        <li><a href="contact.html" class="">Contact</a></li>
+        <li><a href="profile.html" class="">Profile</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="login.html" class="nav-pill-btn" id="nav-auth-btn">
+          <i class="fa-solid fa-user"></i>
+          <span class="hide-sm">Login</span>
+        </a>
+        <a href="cart.html" class="nav-pill-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="hide-sm">Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- Hero Banner -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-tag">Genuine Instruments &bull; Free Action Setup</span>
+          <h1>Inspire Your Melody with <span class="neon-text">Tei's Instrument</span></h1>
+          <p>From beginner Acoustic Guitars and studio Digital Pianos to full Jazz Drum Kits and professional recording equipment.</p>
+          <div class="hero-actions">
+            <a href="shop.html" class="btn btn-primary">
+              Explore Shop <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="register.html" class="btn btn-outline">Create Member Account</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>500+</strong><span>Instruments</span></div>
+            <div><strong>24 Months</strong><span>Official Warranty</span></div>
+            <div><strong>100%</strong><span>Free Pre-Delivery Setup</span></div>
+          </div>
+        </div>
+
+        <div class="hero-image-box">
+          <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1000&q=80"
+               alt="Tei's Instrument Music Studio Showroom"
+               onerror="this.src=FALLBACK_IMG">
+        </div>
+      </div>
+    </section>
+
+    <!-- Instrument Categories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Instrument Categories</h2>
+            <p>Browse quickly by the instrument family you are looking for</p>
+          </div>
+        </div>
+        <div class="category-grid">
+          <a href="shop.html?category=Guitar,Violin" class="category-card">
+            <i class="fa-solid fa-guitar"></i>
+            <h3>Guitar &amp; Violin</h3>
+            <span>Acoustic, Electric, Violin</span>
+          </a>
+          <a href="shop.html?category=Piano" class="category-card">
+            <i class="fa-solid fa-music"></i>
+            <h3>Piano &amp; MIDI</h3>
+            <span>Digital Piano, Controllers</span>
+          </a>
+          <a href="shop.html?category=Drums" class="category-card">
+            <i class="fa-solid fa-drum"></i>
+            <h3>Drums &amp; Percussion</h3>
+            <span>Jazz Kits, Stage Percussion</span>
+          </a>
+          <a href="shop.html?category=Accessories" class="category-card">
+            <i class="fa-solid fa-headphones"></i>
+            <h3>Studio Accessories</h3>
+            <span>Headphones, Condenser Mics</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Featured Products</h2>
+            <p>Most popular instruments chosen by musicians at Tei's Instrument</p>
+          </div>
+          <a href="shop.html" class="btn btn-outline btn-sm">View All &rarr;</a>
+        </div>
+        <div class="product-grid" id="featured-products"></div>
+      </div>
+    </section>
+
+    <!-- Service Commitments -->
+    <section class="section" style="padding-top: 12px;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2>Why Choose Tei's Instrument?</h2>
+            <p>Supporting your musical journey from the very first note</p>
+          </div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-box">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Free Action Setup</h3>
+            <p>Every stringed instrument is inspected for neck relief and comfortable string height before shipping.</p>
+          </div>
+          <div class="feature-box">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Up to 24-Month Warranty</h3>
+            <p>100% authentic products from Yamaha, Fender, Roland, and Pearl backed by a 7-day 1-for-1 exchange policy.</p>
+          </div>
+          <div class="feature-box">
+            <i class="fa-solid fa-box-open"></i>
+            <h3>3-Layer Shockproof Packaging</h3>
+            <p>Safe nationwide delivery with full inspection and sound check allowed prior to payment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom: 12px;">
+            <i class="fa-solid fa-guitar"></i>
+            <span class="neon-text">Tei's Instrument</span>
+          </a>
+          <p>Genuine musical instrument &amp; studio gear store for musicians — from first-time learners to professional studios.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Instrument Shop</a></li>
+            <li><a href="cart.html">My Cart &amp; Checkout</a></li>
+            <li><a href="login.html">Login</a> / <a href="register.html">Register</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Information</h4>
+          <p><i class="fa-solid fa-location-dot" style="color: var(--accent);"></i> Cau Giay, Hanoi</p>
+          <p><i class="fa-solid fa-phone" style="color: var(--accent);"></i> 0987 654 321</p>
+          <p><i class="fa-solid fa-envelope" style="color: var(--accent);"></i> hello@teisinstrument.vn</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Tei's Instrument. Custom-built Front-end Website using HTML5, CSS3 &amp; JavaScript.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Modular JavaScript Files -->
+  <script src="js/products.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/shop.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

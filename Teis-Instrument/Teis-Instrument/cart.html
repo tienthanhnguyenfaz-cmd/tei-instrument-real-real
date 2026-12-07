@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Cart & Checkout | Tei's Instrument</title>
+  <!-- Google Fonts: Space Grotesk + Be Vietnam Pro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Shared Project Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <i class="fa-solid fa-guitar"></i>
+        <span class="neon-text">Tei's Instrument</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="">Home</a></li>
+        <li><a href="shop.html" class="">Shop</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="contact.html" class="">Contact</a></li>
+        <li><a href="profile.html" class="">Profile</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="login.html" class="nav-pill-btn" id="nav-auth-btn">
+          <i class="fa-solid fa-user"></i>
+          <span class="hide-sm">Login</span>
+        </a>
+        <a href="cart.html" class="nav-pill-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="hide-sm">Cart</span>
+          <span class="cart-badge" id="cart-count">0</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>My Cart &amp; Checkout</h1>
+        <p>Review your selected instruments, apply coupon code <strong>TEI10</strong> for 10% off, and complete your order.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cart-layout">
+        <div style="display: flex; flex-direction: column; gap: 24px;">
+          <div class="panel">
+            <h2>Cart Items</h2>
+            <div id="cart-list"></div>
+          </div>
+
+          <div class="panel">
+            <h2>Recent Order History</h2>
+            <div id="order-history"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Order Summary</h2>
+
+          <div style="display: flex; gap: 8px; margin-bottom: 18px;">
+            <input type="text" id="coupon-input" class="form-control" placeholder="Enter coupon code (TEI10)">
+            <button type="button" id="apply-coupon" class="btn btn-outline btn-sm">Apply</button>
+          </div>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="subtotal">0 VND</span>
+          </div>
+          <div class="summary-row">
+            <span>Discount</span>
+            <span id="discount-amount" style="color: var(--success);">0 VND</span>
+          </div>
+          <div class="summary-row">
+            <span>Shipping</span>
+            <span style="color: var(--success);">Free</span>
+          </div>
+          <div class="summary-total">
+            <span>Grand Total</span>
+            <span id="grand-total" style="color: var(--accent);">0 VND</span>
+          </div>
+
+          <hr style="border: none; border-top: 1px solid var(--border-color); margin: 22px 0;">
+
+          <h2>Delivery Information</h2>
+          <form id="checkout-form" novalidate>
+            <div class="form-group">
+              <label for="cus-name">Full Name</label>
+              <input type="text" id="cus-name" class="form-control" placeholder="Nguyen Van A">
+              <div id="err-name" class="error-text"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="cus-phone">Phone Number (10 digits)</label>
+              <input type="tel" id="cus-phone" class="form-control" placeholder="0912345678">
+              <div id="err-phone" class="error-text"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="cus-address">Shipping Address</label>
+              <textarea id="cus-address" class="form-control" rows="2" placeholder="House number, street, district, city"></textarea>
+              <div id="err-address" class="error-text"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 6px;">
+              <i class="fa-solid fa-check-circle"></i> Confirm Order
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="margin-bottom: 12px;">
+            <i class="fa-solid fa-guitar"></i>
+            <span class="neon-text">Tei's Instrument</span>
+          </a>
+          <p>Genuine musical instrument &amp; studio gear store for musicians — from first-time learners to professional studios.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Instrument Shop</a></li>
+            <li><a href="cart.html">My Cart &amp; Checkout</a></li>
+            <li><a href="login.html">Login</a> / <a href="register.html">Register</a></li>
+            <li><a href="profile.html">My Profile</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Information</h4>
+          <p><i class="fa-solid fa-location-dot" style="color: var(--accent);"></i> Cau Giay, Hanoi</p>
+          <p><i class="fa-solid fa-phone" style="color: var(--accent);"></i> 0987 654 321</p>
+          <p><i class="fa-solid fa-envelope" style="color: var(--accent);"></i> hello@teisinstrument.vn</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Tei's Instrument. Custom-built Front-end Website using HTML5, CSS3 &amp; JavaScript.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast"></div>
+
+  <!-- Modular JavaScript Files -->
+  <script src="js/products.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
